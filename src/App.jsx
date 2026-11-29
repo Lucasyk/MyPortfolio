@@ -22,6 +22,9 @@ export default function Home() {
         <a className="navGithub" href="https://github.com/lucasyk" target="_blank" rel="noreferrer"><Code2 size={18} /><span>GitHub</span></a>
       </nav>
       <section className="hero shell" id="top">
+        <div className="photo">
+          <img src="../public/Me.png" alt="Lucas Koga" className="profile-image" />
+        </div>
         <div className="eyebrow"><span /> Full-stack developer based in Japan</div>
         <h1>I build software<em> for fun!!!</em></h1>
         <div className="heroFooter">
