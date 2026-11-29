@@ -69,16 +69,25 @@ a {
 	flex-direction: column;
 	position: relative;
 }
+.eyebrow-container {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-evenly;
+	align-items: center;
+}
 .eyebrow {
 	display: flex;
+	flex-direction: column;
 	align-items: center;
 	gap: 10px;
 	text-transform: uppercase;
 	letter-spacing: 0.14em;
 	font-size: 0.75rem;
 	font-weight: 800;
+  margin-right: 12rem;
 }
 .eyebrow span {
+  margin-top: 12px;
 	width: 9px;
 	height: 9px;
 	border-radius: 50%;
@@ -414,9 +423,9 @@ a {
 }
 
 .profile-image {
-    width: 320px;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    border-radius: 24px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+	width: 320px;
+	aspect-ratio: 4 / 5;
+	object-fit: cover;
+	border-radius: 24px;
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
 }

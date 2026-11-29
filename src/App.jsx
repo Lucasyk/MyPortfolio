@@ -86,17 +86,19 @@ export default function Home() {
 			<section
 				className="hero shell"
 				id="top">
-				<div className="eyebrow">
-					<img
-						src={`${import.meta.env.BASE_URL}Me.png`}
-						alt="Lucas Koga"
-						className="profile-image"
-					/>
-					<span /> Full-stack developer based in Japan
+				<div className="eyebrow-container">
+					<div className="eyebrow">
+						<img
+							src={`${import.meta.env.BASE_URL}Me.png`}
+							alt="Lucas Koga"
+							className="profile-image"
+						/>
+						<span /> Full-stack developer based in Japan
+					</div>
+					<h1>
+						I build software<em> for fun!!!</em>
+					</h1>
 				</div>
-				<h1>
-					I build software<em> for fun!!!</em>
-				</h1>
 				<div className="heroFooter">
 					<p>
 						I&apos;m Lucas Koga—a programmer turning ambitious ideas into
