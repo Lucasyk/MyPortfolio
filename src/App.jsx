@@ -86,14 +86,12 @@ export default function Home() {
 			<section
 				className="hero shell"
 				id="top">
-				<div className="photo">
+				<div className="eyebrow">
 					<img
 						src={`${import.meta.env.BASE_URL}Me.png`}
 						alt="Lucas Koga"
 						className="profile-image"
 					/>
-				</div>
-				<div className="eyebrow">
 					<span /> Full-stack developer based in Japan
 				</div>
 				<h1>
