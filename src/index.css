@@ -344,6 +344,12 @@ a {
 		-webkit-text-stroke-width: 1.3px;
 	}
 
+	@media (prefers-color-scheme: light){
+		.hero h1 em {
+			-webkit-text-stroke-color: #111316;
+		}
+	}
+
 	@media (prefers-color-scheme: dark) {
 		.hero h1 em {
 			-webkit-text-stroke-color: var(--signal);
