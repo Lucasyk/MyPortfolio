@@ -343,6 +343,13 @@ a {
 	.hero h1 em {
 		-webkit-text-stroke-width: 1.3px;
 	}
+
+	@media (prefers-color-scheme: dark) {
+		.hero h1 em {
+			-webkit-text-stroke-color: var(--signal);
+		}
+	}
+
 	.heroFooter {
 		align-items: center;
 		gap: 20px;
